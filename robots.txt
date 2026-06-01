@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /page/
+Allow: /page/
+
+# Sitemap
+Sitemap: https://doggirl-b.github.io/sitemap.xml

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="DogGirl Videos logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8a020"/>
+      <stop offset="100%" stop-color="#c45c10"/>
+    </linearGradient>
+    <clipPath id="circle"><circle cx="80" cy="80" r="76"/></clipPath>
+  </defs>
+  <!-- background circle -->
+  <circle cx="80" cy="80" r="80" fill="url(#bg)"/>
+  <!-- ear left -->
+  <ellipse cx="38" cy="42" rx="18" ry="26" fill="#5c2d00" transform="rotate(-20 38 42)"/>
+  <ellipse cx="38" cy="44" rx="11" ry="18" fill="#8b4513" transform="rotate(-20 38 44)"/>
+  <!-- ear right -->
+  <ellipse cx="122" cy="42" rx="18" ry="26" fill="#5c2d00" transform="rotate(20 122 42)"/>
+  <ellipse cx="122" cy="44" rx="11" ry="18" fill="#8b4513" transform="rotate(20 122 44)"/>
+  <!-- head -->
+  <ellipse cx="80" cy="82" rx="44" ry="42" fill="#c97b3a"/>
+  <!-- snout -->
+  <ellipse cx="80" cy="100" rx="22" ry="16" fill="#d9935a"/>
+  <!-- nose -->
+  <ellipse cx="80" cy="94" rx="10" ry="7" fill="#2a1a08"/>
+  <ellipse cx="76" cy="91" rx="3" ry="2" fill="#5a3a20" opacity=".6"/>
+  <!-- nostrils -->
+  <ellipse cx="75" cy="95" rx="3" ry="2.5" fill="#1a0d00"/>
+  <ellipse cx="85" cy="95" rx="3" ry="2.5" fill="#1a0d00"/>
+  <!-- mouth -->
+  <path d="M70 103 Q80 112 90 103" fill="none" stroke="#5a3020" stroke-width="2" stroke-linecap="round"/>
+  <!-- eyes -->
+  <circle cx="62" cy="74" r="10" fill="#fff"/>
+  <circle cx="98" cy="74" r="10" fill="#fff"/>
+  <circle cx="64" cy="75" r="7" fill="#3d1f00"/>
+  <circle cx="100" cy="75" r="7" fill="#3d1f00"/>
+  <circle cx="65" cy="73" r="3" fill="#000"/>
+  <circle cx="101" cy="73" r="3" fill="#000"/>
+  <!-- eye shine -->
+  <circle cx="67" cy="71" r="2" fill="#fff" opacity=".8"/>
+  <circle cx="103" cy="71" r="2" fill="#fff" opacity=".8"/>
+  <!-- eyebrows -->
+  <path d="M54 65 Q62 61 70 65" fill="none" stroke="#5c2d00" stroke-width="3" stroke-linecap="round"/>
+  <path d="M90 65 Q98 61 106 65" fill="none" stroke="#5c2d00" stroke-width="3" stroke-linecap="round"/>
+  <!-- tongue -->
+  <ellipse cx="80" cy="111" rx="8" ry="6" fill="#e05060"/>
+  <path d="M72 109 Q80 118 88 109" fill="#e05060"/>
+  <line x1="80" y1="107" x2="80" y2="116" stroke="#c03050" stroke-width="1.5"/>
+</svg>
